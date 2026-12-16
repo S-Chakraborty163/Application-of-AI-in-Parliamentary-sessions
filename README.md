@@ -263,8 +263,6 @@ streamlit run src/streamlit_app.py
 cloudflared tunnel --url http://localhost:8501
 ```
 
-> ⚠️ Update install/run commands above to match your actual scripts and dependency list before publishing.
-
 ---
 
 ## 🗺️ Roadmap
